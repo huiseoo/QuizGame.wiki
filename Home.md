@@ -8,7 +8,7 @@
 5. [Usage Guide](#usage-guide)
 6. [Class Documentation](#class-documentation)
 7. [Protocol Specification](#protocol-specification)
-8. [Contributing](#contributing)
+
 
 ## Project Overview
 Network Quiz Application은 Java 소켓 프로그래밍을 활용한 클라이언트-서버 구조의 네트워크 퀴즈 시스템입니다. 컴퓨터 네트워킹 지식을 테스트하기 위한 대화형 퀴즈를 제공합니다.
